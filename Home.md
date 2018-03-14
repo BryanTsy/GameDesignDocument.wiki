@@ -21,7 +21,8 @@ Retro style
 ***
 # Game Screens and Flow
 ![](wiki/main.PNG)
-
+![](wiki/ready.PNG)
+![](wiki/highscore.PNG)
 
 ***
 # User Interface
