@@ -20,7 +20,7 @@ computer
 Retro style 
 ***
 # Game Screens and Flow
-![](1)
+![](wiki/main.PNG)
 
 
 ***
