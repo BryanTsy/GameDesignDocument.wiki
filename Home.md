@@ -17,7 +17,7 @@ computer
 ## Visual Style:
 8-bit Pixel (style of Mario games)
 ## Audio Style:
-Retro style
+Retro style 1
 ***
 # Game Screens and Flow
 ![](1)
