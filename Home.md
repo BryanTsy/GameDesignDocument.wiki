@@ -20,8 +20,11 @@ computer
 Retro style 
 ***
 # Game Screens and Flow
+## example of the game's main menu page (will be changed afterward)
 ![](wiki/main.PNG)
+## This is where player start the game, and there is a pause at the left top corner
 ![](wiki/ready.PNG)
+## example of highscore page.
 ![](wiki/highscore.PNG)
 
 ***
