@@ -29,7 +29,11 @@ Retro style
 
 ***
 # **User Interface**
+For the main menu screen, players will be able to select and play 1 of 3 game modes, which is classic, multiplayer and insanity. A retro style music will be played in the background. Another option will be available too once click into any of the gamemode but before the game play, whereby the players can choose their own character to play as.
 
+For the game play screen in classic and multiplayer mode, it consists of a typical nature/city style background, a flat terrain with plumbing tubes that will appear from the right of the screen and a pause button at the top left corner. In insanity mode, the screen will rotate clockwise and anti clockwise and they will be more obstacle to dodge like fireball etc etc.
+
+For the game over screen, a scoreboard that includes current score, best score & medal will pop up. Two buttons will be at the bottom of the page that is the restart or menu button. The background is the scene when the player lose.
 ***
 # **Gameplay**
 The gameplay for flappy bird is fairly simple as the player only needs to use one button to play the whole game which is either the upper arrow/space on pc. When these particular buttons are pressed the bird "flaps" or moves in the upward direction however during the small period of the time of not being tapped the bird will gradually start to fall or go in the downward direction. The sole goal of the player is to use this function to avoid the obstacles and go through them without hitting them. If the player touches single obstacle the game will load to a game over screen and the player has to start from the beginning level. The more obstacles the player passes through the level progresses as well making the game more intense/hard or interesting for the player. The game also includes noises/sounds as a feedback for the player to indicate the current ongoing situation. For example when the player presses upper arrow/space bar the game will in return give a flapping sound to indicate that it is flying higher. In addition when the player touches any obstacles it will return a game over signal to indicate the player has lost.
