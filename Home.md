@@ -40,5 +40,12 @@ The gameplay for flappy bird is fairly simple as the player only needs to use on
 
 ***
 # **Assets**
-
+1. number O to 9 pictures
+2. background pictures for day time and night time
+3. floor picture
+4. flappy bird flapping pictures (up,middle and down)
+5. pictures for gameover and welcome message
+6. pictures for obstacle
+7. background music
+8. gameover music
 ***
