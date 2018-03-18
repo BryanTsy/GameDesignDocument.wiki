@@ -48,4 +48,5 @@ The gameplay for flappy bird is fairly simple as the player only needs to use on
 6. pictures for obstacle
 7. background music
 8. gameover music
+9. pictures of quit and okay button
 ***
