@@ -49,6 +49,7 @@ The gameplay for flappy bird is fairly simple as the player only needs to use on
 7. background music
 8. gameover music
 9. pictures of quit and okay button
+
 ***
 # **Week 4 Task - Tey Yee**
 1.	Need a list of all the files, and description of what each file is for. Decide where this is stored. Put in wiki. [26-03-2018, Tey Yee, The tasks are completed and upload to wiki]
@@ -56,9 +57,9 @@ The files needed in this project are:
 * Content
   * Use to store the sounds, fonts and textures.
 * Entities
- * Store the .cs file for bird, bullet, paratroopa and pipe.
+  * Store the .cs file for bird, bullet, paratroopa and pipe.
 * Program File
- * FlappyGame.cs, Program.cs and Statics.cs that stored in the main folder.
+  * FlappyGame.cs, Program.cs and Statics.cs that stored in the main folder.
 * These files are stored in a main folder called FlappyBird-master. The folder will always upload to the GitHub to make sure everyone can get the latest version of project.
 
 2.	Are some files (code or resources) not being used or not needed? Create a list and share on wiki. [26-03-2018, Tey Yee, The list is created and upload to wiki]
@@ -66,3 +67,5 @@ The files needed in this project are:
 
 3.	Are there any obvious TODO, BUG or FIXME comments in the code base that we should know about? Someone should check and report. [26-03-2018, Tey Yee, The code base is checked and report in the next meeting]
 * None.
+
+***
