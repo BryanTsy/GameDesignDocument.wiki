@@ -68,4 +68,9 @@ The files needed in this project are:
 3.	Are there any obvious TODO, BUG or FIXME comments in the code base that we should know about? Someone should check and report. [26-03-2018, Tey Yee, The code base is checked and report in the next meeting]
 * None.
 
+Research List on tools or program besides Xamarin studio that can be used for coding (Bryan Ting Sie Yew)
+1. Visual Studio 
+2. Visual Basic
+3. Git Command Line Tool
+
 ***
