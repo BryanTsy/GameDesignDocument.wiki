@@ -72,5 +72,4 @@ Research List on tools or program besides Xamarin studio that can be used for co
 1. Visual Studio 
 2. Visual Basic
 3. Git Command Line Tool
-
 ***
