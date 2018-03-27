@@ -73,3 +73,8 @@ Research List on tools or program besides Xamarin studio that can be used for co
 2. Visual Basic
 3. Git Command Line Tool
 ***
+# **Week 4 Task - List for extensions/ideas**
+1. Multiplayer mode added to the classic flappy bird where you can play and compete with friends
+2. Crazy mode in the difficulty selection menu where the screen rotates as the player plays making the game much more interesting and challenging
+3.
+4.
